@@ -9,7 +9,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#e6e5df">
 <link rel="preload" href="fonts/os-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <header id="bar"><button class="home" data-go="#top">Clark Family Archive</button><nav><button data-go="#family">The family</button><button data-go="#film">Films</button><button data-go="#map">Map</button><button data-go="#stories">Stories</button><button data-go="#collection">Collection</button><button data-go="tree">Tree</button></nav><button data-go="search">Search</button></header>
@@ -34,15 +34,27 @@
 <section id="about"><h2>How sure is it?</h2><p class="lead" id="sure"></p><dl id="key"></dl></section>
 </main>
 <footer id="foot"></footer>
-<nav id="tabs"><button data-go="#family">Family</button><button data-go="#film">Films</button><button data-go="#map">Map</button><button data-go="#stories">Stories</button><button data-go="tree">Tree</button></nav>
+<nav id="tabs"><button data-dk="tree"><svg class="i"><use href="#i-tree"/></svg>Tree</button><button data-dk="family"><svg class="i"><use href="#i-fam"/></svg>Family</button><button data-dk="pictures"><svg class="i"><use href="#i-pic"/></svg>Pictures</button><button data-dk="stories"><svg class="i"><use href="#i-book"/></svg>Stories</button><button data-dk="films"><svg class="i"><use href="#i-film"/></svg>Films</button></nav>
 
-<div id="treev" aria-label="Family tree"><div id="stage"><div id="world"></div></div><div class="tb"><button data-go="closetree">Close</button><button id="tw"></button><span></span><button data-go="search">Search</button></div><div class="tz"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zfit">All</button></div><button id="now"></button></div>
+<div id="treev" aria-label="Family tree"><div id="stage"><div id="world"></div></div><div class="tb"><button class="dt" data-go="closetree">Close</button><button class="ph pill" data-go="archive"><svg class="i"><use href="#i-open"/></svg>Archive</button><span></span><button class="dt" data-tv="tree">Tree</button><button class="dt" data-tv="fam">One family</button><button class="dt" data-tv="wheel">Wheel</button><button class="pill" data-go="sides"><svg class="i ph"><use href="#i-side"/></svg>Sides</button><button class="pill rd" data-go="search" aria-label="Search"><svg class="i ph"><use href="#i-find"/></svg><b class="dt">Search</b></button></div><div class="tz"><button class="ph" data-tv="wheel" aria-label="See it as a wheel"><svg class="i"><use href="#i-wheel"/></svg></button><button id="zin" aria-label="Zoom in"><svg class="i"><use href="#i-plus"/></svg></button><button id="zout" aria-label="Zoom out"><svg class="i"><use href="#i-minus"/></svg></button><button id="zfit" aria-label="Show everything"><svg class="i"><use href="#i-fit"/></svg></button></div><div id="now"></div></div>
 
 <div id="reader" role="dialog" aria-modal="true" aria-label="Story"><div class="rt"><span></span><button data-rd="close">Close</button></div><div class="pg"></div><div class="rb"><button data-rd="prev">Back</button><span></span><button data-rd="next">Next</button></div></div>
 
 <div id="view" role="dialog" aria-modal="true" aria-label="Look closely"><div class="desk"><img alt=""></div><div class="tb"><button data-vw="close">Close</button><span></span><button data-vw="in" aria-label="Zoom in">+</button><button data-vw="out" aria-label="Zoom out">&minus;</button><button data-vw="fit">Whole page</button></div><div class="slip"></div></div>
 
-<dialog id="dlg"><button class="x" id="shut">Close</button><div id="body" tabindex="-1" autofocus></div></dialog>
-<script src="land.js?v=9"></script><script src="places.js?v=9"></script><script src="data.js?v=9"></script><script src="chart.js?v=9"></script><script src="app.js?v=9"></script>
+<dialog id="dlg"><div class="grab"><button id="bk" hidden>Back</button><i></i><button id="shut">Close</button></div><div id="body" tabindex="-1" autofocus></div></dialog>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 21v-6M6 8c0 4 2.500 7 6 7s6-3 6-7M12 15V8"/><circle cx="6" cy="5.500" r="2.200"/><circle cx="12" cy="5.500" r="2.200"/><circle cx="18" cy="5.500" r="2.200"/></symbol>
+<symbol id="i-fam" viewBox="0 0 24 24"><circle cx="8.500" cy="8" r="3.200"/><path d="M2.500 19.500c0-4 2.600-6 6-6s6 2 6 6"/><circle cx="16.500" cy="9" r="2.600"/><path d="M17 14c2.700.1 4.500 1.900 4.500 5"/></symbol>
+<symbol id="i-pic" viewBox="0 0 24 24"><path d="M7.500 7.500h13v10.500h-13zM16.500 4.500h-13V15"/><path d="m7.500 16 3.800-3.800 3 3 2.200-2.200 4 4"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.500C10 5 7 4.500 3.500 4.500v13c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2v-13c-3.500 0-6.500.5-8.500 2zM12 6.500v13"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><path d="M3.500 5.500h17v13h-17z"/><path d="m10 9 5 3-5 3z"/></symbol>
+<symbol id="i-find" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6"/><path d="m15 15 5.500 5.500"/></symbol>
+<symbol id="i-side" viewBox="0 0 24 24"><path d="M12 20v-5M5 9v2.500c0 2 1.500 3.500 3.500 3.500h7c2 0 3.500-1.500 3.500-3.500V9"/><circle cx="5" cy="6.500" r="2.300"/><circle cx="19" cy="6.500" r="2.300"/></symbol>
+<symbol id="i-open" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 9.500h16M9.500 9.500V19"/></symbol>
+<symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="3"/><path d="M12 3.500V9M12 15v5.500M3.500 12H9M15 12h5.500"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="m6 14.500 6-6 6 6"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9.500 6 6 6-6"/></symbol>
+</defs></svg>
+<script src="land.js?v=10"></script><script src="places.js?v=10"></script><script src="data.js?v=10"></script><script src="chart.js?v=10"></script><script src="app.js?v=10"></script>
 </body>
 </html>
