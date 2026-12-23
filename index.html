@@ -3,41 +3,46 @@
 <head>
 <meta charset="utf-8">
 <title>Clark Family Archive</title>
-<meta name="claude:search" content="A family history site for one New Zealand family, with a short narrated film, a time map that shows where every relative lived in any year, full-screen stories told over a moving map, a wall of old photographs and newspaper clippings, and a zoomable family tree. Also known as a genealogy site or ancestor archive.">
-<meta name="description" content="Miners, soldiers, a mayor and a baths caretaker, and the 1913 farm ballot that put both sides of the family in the same town.">
+<meta name="claude:search" content="A family history archive for one New Zealand family, sorted by grandparent. Old marriage registers you can read with a magnifying glass, a short film told by an ancestor born in 1857, an engraved chart of where everyone lived in any year, short illustrated stories and a family tree.">
+<meta name="description" content="Old registers, photographs and one voice on tape, sorted by grandparent.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#0a1024">
-<link rel="preload" href="fonts/league.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=8">
+<meta name="theme-color" content="#e6e5df">
+<link rel="preload" href="fonts/os-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
-<header id="bar"><b>Clark family</b><button class="wide" data-go="#film">Film</button><button class="wide" data-go="#when">Time map</button><button class="wide" data-go="#stories">Stories</button><button class="wide" data-go="#pictures">Pictures</button><button class="wide" data-go="tree">Tree</button><button data-go="search"><svg class="i"><use href="#s-find"/></svg>Search</button></header>
+<header id="bar"><button class="home" data-go="#top">Clark Family Archive</button><nav><button data-go="#family">The family</button><button data-go="#film">Films</button><button data-go="#map">Map</button><button data-go="#stories">Stories</button><button data-go="#collection">Collection</button><button data-go="tree">Tree</button></nav><button data-go="search">Search</button></header>
 <main>
-<section id="hero" class="dark"><canvas aria-hidden="true"></canvas><div class="in"><h1>How the Clarks got here</h1><p id="intro"></p><div class="acts"><button class="btn red" data-film="0"><svg class="i" style="fill:currentColor;stroke:none"><use href="#s-play"/></svg>Watch the film</button><button class="btn line" data-go="#finds">See the best bits</button></div></div></section>
-<section id="finds"><div class="wrap"><div class="top2"><div><h2>The best bits</h2><p class="lead">Tap any of them to see where it comes from.</p></div><button class="btn" data-go="random">Show me something random</button></div><div id="grid"></div></div></section>
-<section id="film" class="dark"><div class="wrap"><button class="stage" data-film="0" style="background-image:url(img/43.jpg);background-position:70% 18%"><h2>To tell you the truth</h2><span class="play"><i><svg class="i"><use href="#s-play"/></svg></i>Play the film, <b id="fm" style="font-weight:inherit;margin:0 .3em">6</b> minutes</span></button><div class="chaps" id="chaps"></div><p class="lead">It runs on Ellen Grattan's own voice. She was born in 1857 and was recorded as an old woman. The narrator is a computer voice.</p></div></section>
-<section id="when" class="dark"><div class="wrap"><h2>Where they were</h2><p class="lead">Drag to any year to see who was alive and where the records put them.</p></div><div id="tm"><canvas></canvas><div class="yr"><b></b><span></span></div><div class="rg"><button class="pillb" data-rg="uk">Britain and Ireland</button><button class="pillb" data-rg="world">World</button><button class="pillb" data-rg="nz">New Zealand</button><button class="pillb" data-rg="waikato">Waikato</button></div></div><div id="tc"><button aria-label="Play through the years"><svg class="i"><use href="#s-play"/></svg></button><input type="range" min="1800" max="2008" value="1875" aria-label="Year"></div><div id="tl"></div></section>
-<section id="stories"><div class="wrap"><h2>Short stories</h2><p class="lead">Each one takes a minute or two. The map moves with them and the real papers come up as you go.</p><div id="row"></div></div></section>
-<section id="pictures" style="padding-top:0"><div class="wrap"><div class="top2"><h2>Pictures and papers</h2><div class="fil" id="fil"></div></div><div id="wall"></div></div></section>
-<section id="treesec" class="dark"><div class="wrap" id="treec"><div><h2>The family tree</h2><p class="lead" id="treep"></p><div class="acts" style="margin-top:26px"><button class="btn red" data-go="tree">Open the tree</button><button class="btn line" data-go="wheel">Open the wheel</button></div></div><canvas id="mini" role="img" aria-label="A wheel of every direct ancestor. Bright pieces are confirmed by an original record."></canvas></div></section>
-<section id="about"><div class="wrap"><h2>How sure is it?</h2><div class="nums" id="nums"></div><p class="lead">Every person has one of these labels, so you can tell a fact from a hunch.</p><div class="key" id="key"></div></div></section>
+<section id="top"><div class="say"><h1>Clark Family Archive</h1><p id="intro"></p><p class="go"><button class="ln" data-go="#film">Watch the films</button><button class="ln" data-go="tree">Open the tree</button></p></div>
+<figure class="reg"><div class="plate" id="reg"><img src="hi/3916m.jpg" width="1700" height="1299" alt="A page of the 1880 marriage register for Hamilton, written in ink on blue paper"><div class="glass" id="glass" tabindex="0" role="slider" aria-label="Magnifying glass. Use the arrow keys to move it." aria-valuetext="Over Ellen Gorton's entry"></div></div><figcaption>Hamilton, April 1880. Ellen Gorton, 22, a servant, is marrying Arthur Grattan, a surveyor. Move the glass to read the page.</figcaption></figure></section>
+
+<section id="family"><h2>Which side is which</h2><p class="lead" id="famp"></p><div id="four"></div></section>
+
+<section id="show"><div class="hd"><h2>Things worth seeing</h2><button class="ln" data-go="random">Surprise me</button></div><div id="hang"></div></section>
+
+<section id="film"><h2>Films</h2><div id="films"></div></section>
+
+<section id="map"><div class="hd"><h2>Where they were</h2><p class="yr"><b></b><span></span></p></div><div id="tmw"><div id="tm"><canvas role="img" aria-label="A chart showing where each relative lived in the chosen year"></canvas></div><div id="tl"></div></div><div id="tc"><button class="ln" id="run">Play</button><div class="rule"><svg aria-hidden="true"></svg><input type="range" min="1800" max="2008" value="1880" aria-label="Year"></div></div><div class="opt"><span class="ink dad">Dad's side</span><span class="ink mum">Mum's side</span><button data-rg="uk">Britain and Ireland</button><button data-rg="world">World</button><button data-rg="nz">New Zealand</button><button data-rg="waikato">Waikato</button></div></section>
+
+<section id="stories"><h2>Stories</h2><p class="lead">Short ones, told with the papers themselves. Turn the pages like a book.</p><div id="toc"></div></section>
+
+<section id="treesec"><div><h2>The family tree</h2><p class="lead" id="treep"></p><p class="go"><button class="ln" data-go="tree">Open the tree</button></p></div><div id="mini"></div></section>
+
+<section id="collection"><div class="hd"><h2>The collection</h2><div class="opt" id="fil"></div></div><div id="wall"></div></section>
+
+<section id="about"><h2>How sure is it?</h2><p class="lead" id="sure"></p><dl id="key"></dl></section>
 </main>
-<footer><div class="wrap" id="foot"></div></footer>
-<nav id="tabs"><button data-go="#hero"><svg class="i"><use href="#s-home"/></svg>Home</button><button data-go="#when"><svg class="i"><use href="#s-map"/></svg>Map</button><button data-go="#stories"><svg class="i"><use href="#s-play"/></svg>Stories</button><button data-go="#pictures"><svg class="i"><use href="#s-pic"/></svg>Pictures</button><button data-go="tree"><svg class="i"><use href="#s-fork"/></svg>Tree</button></nav>
+<footer id="foot"></footer>
+<nav id="tabs"><button data-go="#family">Family</button><button data-go="#film">Films</button><button data-go="#map">Map</button><button data-go="#stories">Stories</button><button data-go="tree">Tree</button></nav>
 
-<div id="treev" aria-label="Family tree"><div id="stage"><div id="world"></div></div><div class="tb t"><div><button data-go="closetree"><svg class="i"><use href="#s-back"/></svg>Back</button><button id="tw"></button></div><div><button data-go="branches">Branches</button><button class="ic" data-go="search" aria-label="Search"><svg class="i"><use href="#s-find"/></svg></button></div></div><div class="tb z"><button class="ic" id="zin" aria-label="Zoom in"><svg class="i"><use href="#s-plus"/></svg></button><button class="ic" id="zout" aria-label="Zoom out"><svg class="i"><use href="#s-minus"/></svg></button><button class="ic" id="zfit" aria-label="Show everything"><svg class="i"><use href="#s-fit"/></svg></button></div><button id="now"></button></div>
+<div id="treev" aria-label="Family tree"><div id="stage"><div id="world"></div></div><div class="tb"><button data-go="closetree">Close</button><button id="tw"></button><span></span><button data-go="search">Search</button></div><div class="tz"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zfit">All</button></div><button id="now"></button></div>
 
-<div id="player" role="region" aria-label="Player"><canvas></canvas><div class="pt"><button data-pl="close" aria-label="Close"><svg class="i"><use href="#s-x"/></svg></button></div><div class="pc"><button data-pl="prev" aria-label="Previous part"><svg class="i"><use href="#s-prev"/></svg></button><button data-pl="toggle" aria-label="Play or pause"><svg class="i solid"><use href="#s-pause"/></svg></button><button data-pl="next" aria-label="Next part"><svg class="i"><use href="#s-next"/></svg></button><time></time><div class="scrub"><input type="range" min="0" max="1000" value="0" aria-label="Position"></div><button data-pl="mute" aria-label="Sound on or off"><svg class="i"><use href="#s-vol"/></svg></button><button class="who" data-pl="who"></button></div><div id="fin"><h2></h2><div class="acts"></div></div><audio preload="auto"></audio></div>
+<div id="reader" role="dialog" aria-modal="true" aria-label="Story"><div class="rt"><span></span><button data-rd="close">Close</button></div><div class="pg"></div><div class="rb"><button data-rd="prev">Back</button><span></span><button data-rd="next">Next</button></div></div>
 
-<dialog id="dlg"><button class="x" id="shut" aria-label="Close"><svg class="i"><use href="#s-x"/></svg></button><div id="body"></div></dialog>
+<div id="view" role="dialog" aria-modal="true" aria-label="Look closely"><div class="desk"><img alt=""></div><div class="tb"><button data-vw="close">Close</button><span></span><button data-vw="in" aria-label="Zoom in">+</button><button data-vw="out" aria-label="Zoom out">&minus;</button><button data-vw="fit">Whole page</button></div><div class="slip"></div></div>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="s-find" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/></symbol><symbol id="s-play" viewBox="0 0 24 24"><path d="M7 4.500v15l13-7.500z"/></symbol><symbol id="s-pause" viewBox="0 0 24 24"><path d="M6 4.500h4.500v15H6zM13.500 4.500H18v15h-4.500z"/></symbol>
-<symbol id="s-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></symbol><symbol id="s-map" viewBox="0 0 24 24"><path d="M9 4 3 6.500v13.500l6-2.500 6 2.500 6-2.500V4l-6 2.500zM9 4v13.500M15 6.500V20"/></symbol><symbol id="s-pic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="m3 16 5-5 4 4 3-3 6 5"/></symbol><symbol id="s-fork" viewBox="0 0 24 24"><path d="M12 21v-7M5 7v3a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4V7M12 14V7"/><circle cx="5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="5" r="2"/></symbol>
-<symbol id="s-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="s-back" viewBox="0 0 24 24"><path d="M14 5 7 12l7 7"/></symbol><symbol id="s-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="s-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="s-fit" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol>
-<symbol id="s-prev" viewBox="0 0 24 24"><path d="M18 5 9 12l9 7zM6 5v14"/></symbol><symbol id="s-next" viewBox="0 0 24 24"><path d="m6 5 9 7-9 7zM18 5v14"/></symbol><symbol id="s-vol" viewBox="0 0 24 24"><path d="M4 9.500h4L13 5v14l-5-4.500H4zM16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/></symbol><symbol id="s-mute" viewBox="0 0 24 24"><path d="M4 9.500h4L13 5v14l-5-4.500H4zM17 9.500l5 5M22 9.500l-5 5"/></symbol>
-</defs></svg>
-<script src="land.js?v=8"></script><script src="places.js?v=8"></script><script src="data.js?v=8"></script><script src="stories.js?v=8"></script><script src="cinema.js?v=8"></script><script src="app.js?v=8"></script>
+<dialog id="dlg"><button class="x" id="shut">Close</button><div id="body" tabindex="-1" autofocus></div></dialog>
+<script src="land.js?v=9"></script><script src="places.js?v=9"></script><script src="data.js?v=9"></script><script src="chart.js?v=9"></script><script src="app.js?v=9"></script>
 </body>
 </html>
