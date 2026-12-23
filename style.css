@@ -120,3 +120,4 @@ audio{width:100%;margin:6px 0}
 #fin{position:absolute;inset:0;background:#070b1ae0;display:none;align-content:center;justify-items:center;gap:22px;text-align:center;padding:24px}#fin.on{display:grid}#fin h2{font-size:clamp(54px,9vw,120px)}#fin .acts{justify-content:center}
 @media(max-width:820px) and (orientation:portrait){.scrub{order:-1;flex:1 0 100%}.pc time{display:none}.pc{gap:0 6px}.pc .who{margin-left:auto;max-width:42vw;overflow:hidden;white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.pc .who[hidden]{display:none}
