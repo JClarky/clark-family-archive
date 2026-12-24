@@ -4,7 +4,7 @@ A family history archive sorted by grandparent. It has marriage registers you ca
 
 **Open it:** https://jclarky.github.io/clark-family-archive/
 
-Living people are hidden. Every person has a label showing how sure the link is, from Confirmed down to Lead.
+For living people it shows a birth year at most. Every person has a label showing how sure the link is, from Confirmed down to Lead.
 
 ## How it is made
 
@@ -19,7 +19,7 @@ Plain HTML, CSS and JavaScript with no build step.
 
 ## Credits
 
-- Ellen Grattan's voice: Otahuhu Historical Society, shared by Doug St George. [The full interview](https://www.binary.co.nz/grindex.html)
+- Ellen Grattan's voice: Otahuhu Historical Society, shared by Doug St George. [His page about the interview](https://www.binary.co.nz/grindex.html)
 - Photographs: Doug St George, The Battersby Bunch, Auckland Libraries Heritage Collections, National Library of New Zealand. The films' photographs are listed at the foot of the site
 - Registers: Archives New Zealand, scanned at [itm.howison.co.nz](https://itm.howison.co.nz)
 - Newspapers: Papers Past, National Library of New Zealand
