@@ -10,7 +10,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#e6e5df">
 <link rel="preload" href="fonts/os-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
 <header id="bar"><button class="home" data-go="#top">Clark Family Archive</button><nav><button data-go="#family">The family</button><button data-go="#film">Films</button><button data-go="#map">Map</button><button data-go="#stories">Stories</button><button data-go="#collection">Collection</button><button data-go="tree">Tree</button></nav><button data-go="search">Search</button></header>
@@ -37,7 +37,7 @@
 <footer id="foot"></footer>
 <nav id="tabs"><button data-dk="tree"><svg class="i"><use href="#i-tree"/></svg>Tree</button><button data-dk="family"><svg class="i"><use href="#i-fam"/></svg>Family</button><button data-dk="pictures"><svg class="i"><use href="#i-pic"/></svg>Pictures</button><button data-dk="stories"><svg class="i"><use href="#i-book"/></svg>Stories</button><button data-dk="films"><svg class="i"><use href="#i-film"/></svg>Films</button></nav>
 
-<div id="treev" aria-label="Family tree"><div id="stage"><div id="world"></div></div><div class="tb"><button class="dt" data-go="closetree">Close</button><button class="ph pill" data-go="archive"><svg class="i"><use href="#i-open"/></svg>Archive</button><span></span><button class="dt" data-tv="tree">Tree</button><button class="dt" data-tv="fam">One family</button><button class="dt" data-tv="wheel">Wheel</button><button class="pill" data-go="sides"><svg class="i ph"><use href="#i-side"/></svg>Sides</button><button class="pill rd" data-go="search" aria-label="Search"><svg class="i ph"><use href="#i-find"/></svg><b class="dt">Search</b></button></div><div class="tz"><button class="ph" data-tv="wheel" aria-label="See it as a wheel"><svg class="i"><use href="#i-wheel"/></svg></button><button id="zin" aria-label="Zoom in"><svg class="i"><use href="#i-plus"/></svg></button><button id="zout" aria-label="Zoom out"><svg class="i"><use href="#i-minus"/></svg></button><button id="zfit" aria-label="Show everything"><svg class="i"><use href="#i-fit"/></svg></button></div><div id="now"></div></div>
+<div id="treev" aria-label="Family tree"><div id="stage"><div id="world"></div></div><div class="tb"><button class="dt" data-go="closetree">Close</button><button class="ph pill" data-go="archive"><svg class="i"><use href="#i-open"/></svg>Archive</button><span></span><button class="dt" data-tv="tree">Tree</button><button class="dt" data-tv="fam">One family</button><button class="dt" data-tv="wheel">Wheel</button><button class="dt" data-go="sides">Sides</button><button class="ph pill" id="vsw"></button><button class="pill rd" data-go="search" aria-label="Search"><svg class="i ph"><use href="#i-find"/></svg><b class="dt">Search</b></button></div><div id="strip" role="group" aria-label="Jump to a side"></div><div class="tz"><button id="zin" aria-label="Zoom in"><svg class="i"><use href="#i-plus"/></svg></button><button id="zout" aria-label="Zoom out"><svg class="i"><use href="#i-minus"/></svg></button><button id="zfit" aria-label="Show everything"><svg class="i"><use href="#i-fit"/></svg></button></div><div id="now"></div></div>
 
 <div id="reader" role="dialog" aria-modal="true" aria-label="Story"><div class="rt"><span></span><button data-rd="close">Close</button></div><div class="pg"></div><div class="rb"><button data-rd="prev">Back</button><span></span><button data-rd="next">Next</button></div></div>
 
@@ -54,8 +54,8 @@
 <symbol id="i-side" viewBox="0 0 24 24"><path d="M12 20v-5M5 9v2.500c0 2 1.500 3.500 3.500 3.500h7c2 0 3.500-1.500 3.500-3.500V9"/><circle cx="5" cy="6.500" r="2.300"/><circle cx="19" cy="6.500" r="2.300"/></symbol>
 <symbol id="i-open" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 9.500h16M9.500 9.500V19"/></symbol>
 <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="3"/><path d="M12 3.500V9M12 15v5.500M3.500 12H9M15 12h5.500"/></symbol>
-<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="m6 14.500 6-6 6 6"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9.500 6 6 6-6"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.500 12 4.500l8 7M6.500 9.500V19h11V9.500"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="m6 14.500 6-6 6 6"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9.500 6 6 6-6"/></symbol>
 </defs></svg>
-<script src="land.js?v=20"></script><script src="places.js?v=20"></script><script src="data.js?v=20"></script><script src="chart.js?v=20"></script><script src="app.js?v=20"></script>
+<script src="land.js?v=21"></script><script src="places.js?v=21"></script><script src="data.js?v=21"></script><script src="chart.js?v=21"></script><script src="app.js?v=21"></script>
 </body>
 </html>
